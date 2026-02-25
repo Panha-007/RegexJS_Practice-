@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>regex</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="flex bg-fuchsia-300  h-[400px] w-100  justify-center mt-20 m-auto">
+        <form id="phoneForm" class=" gap-10 mt-10 ">
+            <input type="text" placeholder="start with 0 min 9 max 10" class="border-2 border-gray-300 p-2 rounded-lg w-80"
+                id="phoneNumber">
+                <br>
+            <button type="submit" class="bg-blue-500 text-white p-2 rounded-lg mt-2 w-80">
+                Submit
+            </button>
+        </form>
+    </div>
+    <div class="flex flex-col items-center bg-fuchsia-300 w-100 h-[400px] justify-center mt-20 m-auto p-10 rounded-xl">
+        <div id="demo" class="text-6xl font-mono font-bold mb-10 text-gray-800">
+            00:00:00
+        </div>
+
+        <div class="flex gap-4">
+            <button id="startBtn" class="bg-blue-500 text-white px-6 py-2 rounded-lg font-bold">Start</button>
+            <button id="stopBtn" class="bg-red-500 text-white px-6 py-2 rounded-lg font-bold">Stop</button>
+            <button id="resetBtn" class="bg-gray-500 text-white px-6 py-2 rounded-lg font-bold">Reset</button>
+        </div>
+    </div>
+   
+    <script src="../src/index.js"></script>
+</body>
+
+</html>
